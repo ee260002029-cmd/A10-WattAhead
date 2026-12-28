@@ -38,7 +38,6 @@ The project follows these stages:
 5. Baseline model development.
 6. Random Forest regression.
 7. Model evaluation using MAE.
-8. Future electricity demand forecasting.
 
 ## Machine Learning Model
 
